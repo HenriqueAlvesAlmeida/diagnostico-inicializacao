@@ -15,6 +15,8 @@
 
 </div>
 
+<p align="center"><img src="docs/captura-demo.png" alt="Diagnóstico de Inicialização" width="820"/></p>
+
 ## 💡 Por que este projeto existe
 
 A tela "Press F1 to Run SETUP" aparece sem explicação e a maioria das dicas na internet é tentativa e erro. Eu queria um programa que olhasse o histórico do próprio Windows e dissesse, com evidências, se é a bateria da placa-mãe, a BIOS ou outra coisa.
